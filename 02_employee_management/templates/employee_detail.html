@@ -1,0 +1,19 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <h2>Employee Records - {{ employee.full_name }}</h2>
+    <img src="{{ employee.image.url }}" alt="{{ employee.full_name }} Image" width="200" />
+    <p>Email : {{ employee.email }}</p>
+    <p>Designation : {{ employee.designation }}</p>
+</body>
+</html>

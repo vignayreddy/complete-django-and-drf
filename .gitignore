@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+*/django_basics/
+pyvenv.cfg
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Django databases & local artifacts
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+staticfiles/
+/02_employee_management/static/
+/day_2/static/
+media/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
